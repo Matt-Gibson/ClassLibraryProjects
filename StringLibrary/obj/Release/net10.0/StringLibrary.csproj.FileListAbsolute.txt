@@ -1,0 +1,11 @@
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/bin/Release/net10.0/StringLibrary.deps.json
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/bin/Release/net10.0/StringLibrary.dll
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/bin/Release/net10.0/StringLibrary.pdb
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.AssemblyInfoInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.AssemblyInfo.cs
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.csproj.CoreCompileInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.dll
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/refint/StringLibrary.dll
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/StringLibrary.pdb
+/Users/matthewgibson/Projects/CsharpProjects/ClassLibraryProjects/StringLibrary/obj/Release/net10.0/ref/StringLibrary.dll
